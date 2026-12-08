@@ -20,7 +20,9 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: 'latest'
+          # Pinned: Hugo 0.156+ removed .Site.Data, which the beautifulhugo theme still uses.
+          # Keep this in step with the local Hugo version.
+          hugo-version: '0.147.3'
           extended: true
 
       - name: Build
