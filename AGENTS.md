@@ -1,5 +1,7 @@
 # AGENTS.md
 
+Instructions for coding agents working in this repository. CLAUDE.md imports this file, so keep everything here.
+
 Personal site and blog for Marc Guyer (https://marc.guyer.me), built with Hugo.
 
 - Work on `dev`. Pushing to `dev` builds and deploys the site (`.github/workflows/deploy.yml`), which

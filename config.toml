@@ -1,4 +1,5 @@
-baseURL = "//marc.guyer.me"
+baseURL = "https://marc.guyer.me/"
+enableRobotsTXT = true
 languageCode = "en-us"
 defaultContentLanguage = "en"
 title = "Marc Guyer"
@@ -179,3 +180,13 @@ enableEmoji = true  # Shorthand emojis in content files - https://gohugo.io/func
     name = "Contact"
     url = "contact/"
     weight = 30
+
+# llms.txt: a plain-text map of the site for AI agents (https://llmstxt.org).
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "llms"]

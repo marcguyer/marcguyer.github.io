@@ -1,0 +1,19 @@
+{{- $about := site.GetPage "/about" -}}
+{{- $resume := site.GetPage "/resume" -}}
+# {{ site.Title }}
+
+> {{ with $resume }}{{ .Description }}{{ end }}
+
+This is Marc Guyer's personal site: his background, resume, and writing on software architecture, infrastructure, payments, and working with AI coding agents.
+
+## About
+
+{{ with $about }}- [About]({{ .Permalink }}): Background, current work, and what he's looking for next
+{{ end }}{{ with $resume }}- [Resume]({{ .Permalink }}): Results by role, with numbers
+{{ end }}- [Resume (PDF)]({{ "marc-guyer-resume.pdf" | absURL }}): The same resume as a printable PDF
+{{ with site.GetPage "/contact" }}- [Contact]({{ .Permalink }}): How to reach him
+{{ end }}
+## Posts
+{{ range (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- end }}
