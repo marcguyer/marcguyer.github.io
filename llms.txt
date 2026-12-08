@@ -1,0 +1,26 @@
+# Marc Guyer
+
+> Marc Guyer — two-time technical cofounder and software architect with 25+ years of taking payment, SaaS, and cinema platforms from idea to production. Based in Philadelphia, PA.
+
+This is Marc Guyer's personal site: his background, resume, and writing on software architecture, infrastructure, payments, and working with AI coding agents.
+
+## About
+
+- [About](https://marc.guyer.me/about/): Background, current work, and what he's looking for next
+- [Resume](https://marc.guyer.me/resume/): Results by role, with numbers
+- [Resume (PDF)](https://marc.guyer.me/marc-guyer-resume.pdf): The same resume as a printable PDF
+- [Contact](https://marc.guyer.me/contact/): How to reach him
+
+## Posts
+
+- [Fourteen Worktrees](https://marc.guyer.me/posts/fourteen-worktrees/): How a small team runs many coding agents in parallel on one monorepo without getting in each other's way, and why the code is still worth keeping.
+- [Idealism Used to Be a Tax](https://marc.guyer.me/posts/idealism-used-to-be-a-tax/): For most of my career, insisting on building software properly cost me time. Now it costs almost nothing, and the insisting is where the value is.
+- [Building a PHP 8.4 Lambda Runtime: Performance Analysis](https://marc.guyer.me/posts/php-84-lambda-runtime-performance/): Performance analysis of a custom PHP 8.4 Lambda runtime on ARM64, comparing cold starts and throughput against Bref and managed runtimes.
+- [Improving Efficiency of AI-Powered Coding with TDD](https://marc.guyer.me/posts/improving-efficiency-ai-powered-coding-tdd/): How Test-Driven Development creates a push-pull feedback loop with AI coding assistants to improve code quality and development speed.
+- [Building Multi-Architecture AWS Lambda Functions with Bref PHP and PostgreSQL](https://marc.guyer.me/posts/bref-php-pdo-postgresql-multi-architecture-example/): Step-by-step guide to building multi-architecture (AMD64/ARM64) AWS Lambda functions with Bref PHP and PostgreSQL PDO on Apple Silicon.
+- [Mezzio Example: Testing Doctrine Entities and Repositories](https://marc.guyer.me/posts/mezzio-example/testing-doctrine-entities-and-repositories/): Writing integration and unit tests for Doctrine entities and repositories in a Mezzio application using PHPUnit.
+- [Mezzio Example: Doctrine Entities and Repositories](https://marc.guyer.me/posts/mezzio-example/doctrine-entities-and-repositories/): Setting up Doctrine ORM entities and repositories in a Mezzio application with practical examples and configuration.
+- [Mezzio Example: Psalm Introduction](https://marc.guyer.me/posts/mezzio-example/psalm-introduction/): Adding Psalm static analysis to a Mezzio application for type safety and catching bugs before runtime.
+- [Mezzio Example: Functional and Unit Testing](https://marc.guyer.me/posts/mezzio-example/functional-and-unit-testing/): Implementing functional and unit tests for a Mezzio REST API application with PHPUnit, covering handlers, middleware, and HTTP testing.
+- [Mezzio Example: Introduction](https://marc.guyer.me/posts/mezzio-example/introduction/): Introduction to building a REST API with Mezzio (formerly Zend Expressive), the PHP middleware microframework from the Laminas project.
+- [Example Recovery Procedure for MySQL Backup Made with Xtrabackup](https://marc.guyer.me/posts/example-recovery-procedure-for-mysql-backup-made-with-xtrabackup/): Step-by-step procedure for recovering a MySQL database from a backup created with Percona Xtrabackup.

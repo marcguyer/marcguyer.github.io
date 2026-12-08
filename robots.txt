@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marc.guyer.me/sitemap.xml
