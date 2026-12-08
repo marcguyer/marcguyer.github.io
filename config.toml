@@ -80,7 +80,7 @@ enableEmoji = true  # Shorthand emojis in content files - https://gohugo.io/func
   comments = true
 
   # Metadata mostly used in document's head
-  description = "Marc Guyer — Cloud Architect and CTO with 25+ years building payment platforms, serverless systems, and SaaS products. PHP, TypeScript, Terraform, REST API specialist."
+  description = "Marc Guyer — two-time technical cofounder and software architect with 25+ years of taking payment, SaaS, and cinema platforms from idea to production. Based in Philadelphia, PA."
   # images = [""]
 
   knowsAbout = [
@@ -110,9 +110,9 @@ enableEmoji = true  # Shorthand emojis in content files - https://gohugo.io/func
   # Title for the browser tab and SEO
   homeTitle = "Marc Guyer"
   # for beatifulhugo
-  subtitle = "Cloud Architect"
+  subtitle = "Technical Cofounder and Software Architect"
   # for hermit with my index override
-  homeSubtitle = "Cloud Architect"
+  homeSubtitle = "Technical Cofounder and Software Architect"
   # for hermit with my index override
   homeSubtitles = [
     "PHP, and Laminas (FKA Zend Framework) Specialist",
